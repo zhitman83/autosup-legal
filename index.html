@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AutoSup — Правовые документы</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background: #0f1117;
+      color: #e2e8f0;
+      line-height: 1.7;
+    }
+    header {
+      background: #1a1d2e;
+      border-bottom: 1px solid #2d3148;
+      padding: 20px 24px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    header h1 { font-size: 20px; font-weight: 700; color: #c8f000; }
+    header span { font-size: 14px; color: #94a3b8; }
+    nav {
+      background: #1a1d2e;
+      border-bottom: 1px solid #2d3148;
+      padding: 0 24px;
+      display: flex;
+      gap: 0;
+    }
+    nav a {
+      display: block;
+      padding: 14px 20px;
+      color: #94a3b8;
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 500;
+      border-bottom: 2px solid transparent;
+      transition: all 0.2s;
+    }
+    nav a:hover, nav a.active {
+      color: #c8f000;
+      border-bottom-color: #c8f000;
+    }
+    .container { max-width: 760px; margin: 0 auto; padding: 40px 24px 80px; }
+    section { display: none; }
+    section.active { display: block; }
+    h2 { font-size: 26px; font-weight: 700; color: #f1f5f9; margin-bottom: 8px; }
+    .updated { font-size: 13px; color: #64748b; margin-bottom: 36px; }
+    h3 { font-size: 16px; font-weight: 600; color: #c8f000; margin: 28px 0 10px; }
+    p { color: #cbd5e1; font-size: 15px; margin-bottom: 12px; }
+    ul { padding-left: 20px; margin-bottom: 12px; }
+    ul li { color: #cbd5e1; font-size: 15px; margin-bottom: 6px; }
+    .card {
+      background: #1a1d2e;
+      border: 1px solid #2d3148;
+      border-radius: 12px;
+      padding: 20px;
+      margin-bottom: 16px;
+    }
+    .contact {
+      background: #1e2535;
+      border: 1px solid #2d3148;
+      border-radius: 12px;
+      padding: 20px 24px;
+      margin-top: 40px;
+    }
+    .contact p { margin: 0; }
+    .contact a { color: #c8f000; text-decoration: none; }
+    a { color: #c8f000; }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>AutoSup</h1>
+  <span>Правовые документы</span>
+</header>
+
+<nav>
+  <a href="#" class="active" onclick="show('privacy', this)">Политика конфиденциальности</a>
+  <a href="#" onclick="show('terms', this)">Условия использования</a>
+</nav>
+
+<div class="container">
+
+  <!-- ── Политика конфиденциальности ─────────────── -->
+  <section id="privacy" class="active">
+    <h2>Политика конфиденциальности</h2>
+    <p class="updated">Последнее обновление: 31 мая 2026 г.</p>
+
+    <p>AutoSup («мы», «приложение») серьёзно относится к конфиденциальности пользователей. Данная политика описывает, какие данные собираются, как используются и как вы можете ими управлять.</p>
+
+    <h3>1. Данные, которые мы собираем</h3>
+    <div class="card">
+      <ul>
+        <li><strong>Данные аккаунта</strong> — имя и адрес электронной почты при регистрации или входе через Google.</li>
+        <li><strong>Данные об автомобилях</strong> — марка, модель, год, пробег, VIN, госномер, фотографии.</li>
+        <li><strong>Журнал обслуживания</strong> — записи о ТО, заправках, расходах и документах.</li>
+        <li><strong>Технические данные</strong> — анонимная информация об ошибках приложения (crash reports).</li>
+      </ul>
+    </div>
+
+    <h3>2. Как мы используем данные</h3>
+    <ul>
+      <li>Синхронизация данных между устройствами через облако.</li>
+      <li>Отправка push-уведомлений о предстоящем ТО и истекающих документах.</li>
+      <li>Улучшение работы приложения на основе анонимной статистики.</li>
+    </ul>
+
+    <h3>3. Сторонние сервисы</h3>
+    <p>Приложение использует следующие сторонние сервисы:</p>
+    <ul>
+      <li><strong>Firebase (Google)</strong> — аутентификация и облачное хранение данных.</li>
+      <li><strong>Google Sign-In</strong> — вход через аккаунт Google.</li>
+    </ul>
+    <p>Данные сервисы имеют собственные политики конфиденциальности, с которыми вы можете ознакомиться на сайтах Google и Firebase.</p>
+
+    <h3>4. Хранение данных</h3>
+    <p>Данные хранятся локально на вашем устройстве (SQLite) и в облаке Firebase. Данные привязаны к вашему аккаунту и доступны только вам.</p>
+
+    <h3>5. Безопасность</h3>
+    <p>Доступ к данным в Firebase защищён правилами безопасности — никто кроме вас не может читать или изменять ваши данные.</p>
+
+    <h3>6. Права пользователя</h3>
+    <ul>
+      <li><strong>Удаление аккаунта</strong> — вы можете удалить аккаунт и все связанные данные в разделе «Аккаунт» приложения.</li>
+      <li><strong>Экспорт данных</strong> — доступен экспорт отчётов в PDF.</li>
+    </ul>
+
+    <h3>7. Дети</h3>
+    <p>Приложение не предназначено для детей до 13 лет. Мы намеренно не собираем данные лиц младше 13 лет.</p>
+
+    <h3>8. Изменения политики</h3>
+    <p>При существенных изменениях политики мы уведомим пользователей через приложение. Актуальная версия всегда доступна по данному URL.</p>
+
+    <div class="contact">
+      <h3 style="margin-top:0">Контакты</h3>
+      <p>По вопросам конфиденциальности: <a href="mailto:zhitman83@gmail.com">zhitman83@gmail.com</a></p>
+    </div>
+  </section>
+
+  <!-- ── Условия использования ─────────────────── -->
+  <section id="terms">
+    <h2>Условия использования</h2>
+    <p class="updated">Последнее обновление: 31 мая 2026 г.</p>
+
+    <p>Используя приложение AutoSup, вы соглашаетесь с настоящими Условиями использования. Если вы не согласны — пожалуйста, не используйте приложение.</p>
+
+    <h3>1. Использование приложения</h3>
+    <p>AutoSup предоставляется для личного, некоммерческого использования в целях учёта расходов, обслуживания и документов на автомобили.</p>
+
+    <h3>2. Аккаунт пользователя</h3>
+    <ul>
+      <li>Вы несёте ответственность за сохранность своих учётных данных.</li>
+      <li>Один человек — один аккаунт.</li>
+      <li>Запрещено использовать приложение в мошеннических целях.</li>
+    </ul>
+
+    <h3>3. Данные пользователя</h3>
+    <p>Все данные, которые вы вводите в приложение (автомобили, записи, фото), принадлежат вам. Мы не претендуем на права собственности на ваши данные.</p>
+
+    <h3>4. Ограничение ответственности</h3>
+    <p>AutoSup предоставляется «как есть». Мы не несём ответственности за:</p>
+    <ul>
+      <li>Потерю данных из-за технических сбоев устройства или сети.</li>
+      <li>Решения, принятые на основе данных из приложения.</li>
+      <li>Любые косвенные или случайные убытки.</li>
+    </ul>
+
+    <h3>5. Изменения приложения</h3>
+    <p>Мы оставляем за собой право изменять или прекращать работу приложения или его функций в любое время с уведомлением или без.</p>
+
+    <h3>6. Изменения условий</h3>
+    <p>Условия могут быть обновлены. Актуальная версия всегда доступна по данному URL. Продолжение использования приложения после изменений означает согласие с новыми условиями.</p>
+
+    <h3>7. Применимое право</h3>
+    <p>Настоящие условия регулируются законодательством Республики Казахстан.</p>
+
+    <div class="contact">
+      <h3 style="margin-top:0">Контакты</h3>
+      <p>По вопросам условий использования: <a href="mailto:zhitman83@gmail.com">zhitman83@gmail.com</a></p>
+    </div>
+  </section>
+
+</div>
+
+<script>
+  function show(id, el) {
+    document.querySelectorAll('section').forEach(s => s.classList.remove('active'));
+    document.querySelectorAll('nav a').forEach(a => a.classList.remove('active'));
+    document.getElementById(id).classList.add('active');
+    el.classList.add('active');
+    return false;
+  }
+</script>
+
+</body>
+</html>
